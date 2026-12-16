@@ -1,9 +1,23 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-16T06:32:02.205182+00:00",
+  "checked_at": "2026-12-16T17:55:54.154429+00:00",
   "status": "ok",
-  "published_count": 47,
+  "published_count": 49,
   "posts": [
+    {
+      "id": 1925,
+      "title": "IYM-014とIYM-016の違い｜ヨーグルトメーカー",
+      "modified": "2026-12-16T16:32:31",
+      "date": "2026-12-16T16:32:31",
+      "link": "https://monohunt.com/iris-iym-014-vs-iym-016/"
+    },
+    {
+      "id": 1924,
+      "title": "タイガーの電気ポットからお湯が出ない｜PDR-G221",
+      "modified": "2026-12-16T16:32:29",
+      "date": "2026-12-16T16:32:29",
+      "link": "https://monohunt.com/tiger-electric-pot-no-hot-water-pdr-g221/"
+    },
     {
       "id": 1914,
       "title": "JBR-401とJED-401の違い｜サーモスのスープジャー",
@@ -14,7 +28,7 @@
     {
       "id": 1913,
       "title": "象印の加湿器に白い汚れ｜クエン酸で取れないとき",
-      "modified": "2026-12-16T12:29:39",
+      "modified": "2026-12-16T15:59:05",
       "date": "2026-12-16T12:29:39",
       "link": "https://monohunt.com/zojirushi-humidifier-white-scale-pikapot/"
     },
