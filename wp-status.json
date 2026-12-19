@@ -1,9 +1,37 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-19T10:43:36.917762+00:00",
+  "checked_at": "2026-12-19T15:52:49.855382+00:00",
   "status": "ok",
-  "published_count": 63,
+  "published_count": 67,
   "posts": [
+    {
+      "id": 2655,
+      "title": "ハリオVSTN-2000Bは必要？普通のはかりとの違い",
+      "modified": "2026-12-19T21:10:46",
+      "date": "2026-12-19T21:10:46",
+      "link": "https://monohunt.com/hario-vstn-2000b-review/"
+    },
+    {
+      "id": 2654,
+      "title": "towerポリ袋エコホルダーLの口コミ｜置き場所と袋選び",
+      "modified": "2026-12-19T21:10:45",
+      "date": "2026-12-19T21:10:45",
+      "link": "https://monohunt.com/tower-poly-bag-eco-holder-l-review/"
+    },
+    {
+      "id": 2653,
+      "title": "貝印AP0308のデメリット｜研げる包丁は？",
+      "modified": "2026-12-19T21:10:44",
+      "date": "2026-12-19T21:10:44",
+      "link": "https://monohunt.com/kai-ap0308-sharpener-demerits/"
+    },
+    {
+      "id": 2652,
+      "title": "BRUNO BOE021のデメリット｜2〜3人向き？",
+      "modified": "2026-12-19T21:10:42",
+      "date": "2026-12-19T21:10:42",
+      "link": "https://monohunt.com/bruno-boe021-demerits/"
+    },
     {
       "id": 2619,
       "title": "RNS-300で布ソファは洗える？買う前の3つの確認",
