@@ -1,9 +1,23 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-20T01:52:45.607865+00:00",
+  "checked_at": "2026-12-20T08:01:18.567084+00:00",
   "status": "ok",
-  "published_count": 67,
+  "published_count": 69,
   "posts": [
+    {
+      "id": 1311,
+      "title": "Anker B2697はPC2台を充電できる？3台目で変わる出力",
+      "modified": "2026-12-20T16:40:06",
+      "date": "2026-12-20T16:40:06",
+      "link": "https://monohunt.com/anker-charger-140w-4ports-b2697/"
+    },
+    {
+      "id": 2656,
+      "title": "tower室内物干し6620｜買う前に測る3か所",
+      "modified": "2026-12-20T14:50:07",
+      "date": "2026-12-20T14:50:07",
+      "link": "https://monohunt.com/tower-6620-folding-clothes-rack/"
+    },
     {
       "id": 2655,
       "title": "ハリオVSTN-2000Bは必要？普通のはかりとの違い",
