@@ -1,9 +1,30 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-21T15:02:27.505573+00:00",
+  "checked_at": "2026-12-21T22:35:23.385150+00:00",
   "status": "ok",
-  "published_count": 85,
+  "published_count": 88,
   "posts": [
+    {
+      "id": 2855,
+      "title": "towerのワイパースタンド5387に入る？買う前の3つの確認",
+      "modified": "2026-12-22T00:04:12",
+      "date": "2026-12-22T00:04:07",
+      "link": "https://monohunt.com/tower-5387-wiper-stand-fit/"
+    },
+    {
+      "id": 2854,
+      "title": "towerマグネット風呂イスSH25のデメリットは？壁と高さの見分け方",
+      "modified": "2026-12-22T00:04:14",
+      "date": "2026-12-22T00:04:07",
+      "link": "https://monohunt.com/tower-magnet-bath-chair-sh25-demerits/"
+    },
+    {
+      "id": 2853,
+      "title": "M-XT4DRBKのデメリットは？左手用トラックボールの3つの注意点",
+      "modified": "2026-12-22T00:04:16",
+      "date": "2026-12-22T00:04:07",
+      "link": "https://monohunt.com/elecom-m-xt4drbk-demerits/"
+    },
     {
       "id": 2812,
       "title": "Tapo P110Mは停電後にどう戻る？復旧直後と予約の違い",
