@@ -1,9 +1,23 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-22T19:15:02.829234+00:00",
+  "checked_at": "2026-12-22T23:49:42.676427+00:00",
   "status": "ok",
-  "published_count": 97,
+  "published_count": 99,
   "posts": [
+    {
+      "id": 2777,
+      "title": "ブルーノのホットプレートは食洗機で洗える？BOE021のお手入れ",
+      "modified": "2026-12-23T06:30:17",
+      "date": "2026-12-23T06:30:17",
+      "link": "https://monohunt.com/bruno-boe021-cleaning-dishwasher/"
+    },
+    {
+      "id": 2772,
+      "title": "Deco X50のIPoE設定｜ブリッジモードと回線直結の違い",
+      "modified": "2026-12-23T06:30:02",
+      "date": "2026-12-23T06:30:02",
+      "link": "https://monohunt.com/deco-x50-ipoe-setup/"
+    },
     {
       "id": 2774,
       "title": "テプラ Lite LR30の余白は減らせる？連続印刷の使い分け",
