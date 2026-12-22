@@ -1,9 +1,44 @@
 {
   "source": "MONOHUNT public WordPress REST API",
-  "checked_at": "2026-12-21T22:35:23.385150+00:00",
+  "checked_at": "2026-12-22T03:53:08.919457+00:00",
   "status": "ok",
-  "published_count": 88,
+  "published_count": 93,
   "posts": [
+    {
+      "id": 2919,
+      "title": "SD-MT4のレーズン自動投入はどこまで？チーズ・チョコとの違い",
+      "modified": "2026-12-22T12:52:45",
+      "date": "2026-12-22T12:52:45",
+      "link": "https://monohunt.com/panasonic-sd-mt4-raisin-auto-dispenser/"
+    },
+    {
+      "id": 2905,
+      "title": "パナソニック MX-S302とMX-S102の違いは？刻む・泡立てるならS302",
+      "modified": "2026-12-22T12:52:31",
+      "date": "2026-12-22T12:52:31",
+      "link": "https://monohunt.com/panasonic-mx-s302-vs-mx-s102/"
+    },
+    {
+      "id": 2917,
+      "title": "Nature Remoでエアコンの表示がずれる？同期と停止通知の違い",
+      "modified": "2026-12-22T12:52:08",
+      "date": "2026-12-22T12:52:08",
+      "link": "https://monohunt.com/nature-remo-aircon-app-status-sync/"
+    },
+    {
+      "id": 2904,
+      "title": "Anker A2688は同時充電で何W？PCとスマホをつなぐとPCは最大65W",
+      "modified": "2026-12-22T11:57:34",
+      "date": "2026-12-22T11:57:34",
+      "link": "https://monohunt.com/anker-a2688-simultaneous-charging/"
+    },
+    {
+      "id": 2778,
+      "title": "韓国の変換プラグはCとSEどっち？ホテルで迷ったら",
+      "modified": "2026-12-22T07:46:56",
+      "date": "2026-12-22T07:46:56",
+      "link": "https://monohunt.com/korea-travel-plug-c-se/"
+    },
     {
       "id": 2855,
       "title": "towerのワイパースタンド5387に入る？買う前の3つの確認",
